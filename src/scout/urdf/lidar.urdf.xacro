@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="a200-0000">
+
+
+  <joint name="lidar_base_joint" type="fixed">
+    <parent link="base_link"/>
+    <child  link="lidar_base"/>
+    <origin xyz="0 0 .23" rpy="0 0 0"/>
+  </joint>
+
+    <joint name="$lidar_frame_joint" type="fixed">
+      <origin xyz="0 0 0.0377" rpy="0 0 0"/>
+      <parent link="lidar_base"/>
+      <child link="lidar_frame"/>
+    </joint>
+
+
+    <link name="lidar_base">
+      <inertial>
+        <mass value="0.83"/>
+        <origin xyz="0 0 0.03585"/>
+        <inertia ixx="${(0.83 * (3.0*0.0516*0.0516 + 0.0717*0.0717)) / 12.0}" ixy="0" ixz="0" iyy="${(0.83 * (3.0*0.0516*0.0516 + 0.0717*0.0717)) / 12.0}" iyz="0" izz="${0.5 * 0.83 * (0.0516*0.0516)}"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="package://scout/meshes/VLP16_base_1.dae"/>
+        </geometry>
+      </visual>
+      <visual>
+        <geometry>
+          <mesh filename="package://scout/meshes/VLP16_base_2.dae"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin rpy="0 0 0" xyz="0 0 0.03585"/>
+        <geometry>
+          <cylinder radius="0.0516" length="0.0717"/>
+        </geometry>
+      </collision>
+    </link>
+
+
+
+    <link name="lidar_frame">
+      <inertial>
+        <mass value="0.01"/>
+        <origin xyz="0 0 0"/>
+        <inertia ixx="1e-7" ixy="0" ixz="0" iyy="1e-7" iyz="0" izz="1e-7"/>
+      </inertial>
+      <visual>
+        <origin xyz="0 0 -0.0377"/>
+        <geometry>
+          <mesh filename="package://scout/meshes/VLP16_scan.dae"/>
+        </geometry>
+      </visual>
+    </link>
+
+  <!-- =====================
+       Gazebo Plugins for the 3D GPU LiDAR
+       ===================== -->
+  <gazebo reference="lidar_frame">
+    <sensor name="gpu_lidar" type="gpu_lidar">
+      <pose>0 0 0 0 0 0</pose>
+      <topic>lidar</topic>
+      <update_rate>10</update_rate>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>1440</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14</min_angle>
+            <max_angle> 3.14</max_angle>
+          </horizontal>
+          <vertical>
+            <samples>30</samples>
+            <resolution>0.01</resolution>
+            <min_angle>-0.2</min_angle>
+            <max_angle> 1.2</max_angle>
+          </vertical>
+        </scan>
+        <range>
+          <min>0.08</min>
+          <max>20.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </ray>
+      <alwaysOn>1</alwaysOn>
+      <visualize>true</visualize>
+    </sensor>
+  </gazebo>
+
+  <!-- =====================
+       Gazebo Plugins for the 2D GPU LiDAR
+       ===================== -->
+  <gazebo reference="lidar_frame">
+    <sensor name="gpu_lidar_2d" type="gpu_lidar">
+      <pose>0 0 0 0 0 0</pose>
+      <topic>lidar_2d</topic>
+      <update_rate>10</update_rate>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>1140</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14</min_angle>
+            <max_angle> 3.14</max_angle>
+          </horizontal>
+          <vertical>
+            <samples>1</samples>
+            <resolution>1</resolution>
+            <min_angle>0.0</min_angle>
+            <max_angle>0.0</max_angle>
+          </vertical>
+        </scan>
+        <range>
+          <min>0.08</min>
+          <max>20.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </ray>
+      <alwaysOn>1</alwaysOn>
+      <visualize>true</visualize>
+    </sensor>
+  </gazebo>
+
+</robot>
