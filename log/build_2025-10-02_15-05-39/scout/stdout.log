@@ -1,0 +1,58 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/the-kid/scout_ws/build/scout
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/config/control.yaml
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/config/nav2_params.yaml
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/__pycache__/gz_sim.launch.cpython-310.pyc
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/__pycache__/platform-service.launch.cpython-310.pyc
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/__pycache__/robot_spawn.launch.cpython-310.pyc
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/__pycache__/simulation.launch.cpython-310.pyc
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/localization_launch.py
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/navigation_launch.py
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/launch/simulation_all_in_one.launch.py
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/maps/empty_map.pgm
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/maps/empty_map.yaml
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_base_1.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_base_1.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_base_2.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_base_2.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_scan.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/VLP16_scan.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/base_link.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/base_link.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/box.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/bumper.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/large_top_plate.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/large_top_plate_collision.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/pacs_top_plate.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/scout_mini_base_link2.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/top_chassis.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/top_chassis.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/top_plate.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/top_plate.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/user_rail.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/wheel.dae
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/meshes/wheel.stl
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/urdf/lidar.urdf.xacro
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/urdf/robot.urdf.xacro
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/urdf/wheel.urdf.xacro
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/worlds/empty_world.sdf
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/ament_index/resource_index/package_run_dependencies/scout
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/ament_index/resource_index/parent_prefix_path/scout
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/environment/ament_prefix_path.sh
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/environment/ament_prefix_path.dsv
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/environment/path.sh
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/environment/path.dsv
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/local_setup.bash
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/local_setup.sh
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/local_setup.zsh
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/local_setup.dsv
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/package.dsv
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/ament_index/resource_index/packages/scout
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/cmake/scoutConfig.cmake
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/cmake/scoutConfig-version.cmake
+-- Symlinking: /home/the-kid/scout_ws/install/scout/share/scout/package.xml

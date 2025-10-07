@@ -1,0 +1,1 @@
+/home/the-kid/scout_ws/build/scout/ament_cmake_environment_hooks/local_setup.sh

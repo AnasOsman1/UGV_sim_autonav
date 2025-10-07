@@ -30,7 +30,7 @@ from launch_ros.parameter_descriptions import ParameterValue
 ARGUMENTS = [
     # Gazebo
     DeclareLaunchArgument(
-        'world', default_value='empty_world',
+        'world', default_value='new',
         description='Gazebo world name (without .sdf)'
     ),
     DeclareLaunchArgument(
@@ -215,7 +215,16 @@ def generate_launch_description():
             'lidar_2d@sensor_msgs/msg/LaserScan@gz.msgs.LaserScan',
             '/lidar/points@sensor_msgs/msg/PointCloud2@gz.msgs.PointCloudPacked'
         ],
+        parameters=[{'qos_overrides./lidar_2d.publisher.reliability': 'best_effort'}],
         output='screen'
+    )
+    
+    # Static transform to fix lidar frame_id issue
+    lidar_frame_fix = Node(
+        package='tf2_ros',
+        executable='static_transform_publisher',
+        name='lidar_frame_broadcaster',
+        arguments=['0', '0', '0', '0', '0', '0', 'lidar_frame', 'husky/robot/base_link/gpu_lidar_2d']
     )
 
     bridge_gt_pose = Node(
@@ -242,6 +251,7 @@ def generate_launch_description():
     ld.add_action(OpaqueFunction(function=_make_gz_sim))
     ld.add_action(clock_bridge)
     ld.add_action(lidar_bridge)
+    ld.add_action(lidar_frame_fix)
     ld.add_action(bridge_gt_pose)
     ld.add_action(bridge_husky)
     ld.add_action(OpaqueFunction(function=_robot_setup))

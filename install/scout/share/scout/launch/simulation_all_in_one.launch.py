@@ -1,0 +1,1 @@
+/home/the-kid/scout_ws/src/scout/launch/simulation_all_in_one.launch.py

@@ -3,18 +3,79 @@
 <package format="3">
   <name>scout</name>
   <version>1.3.1</version>
-  <description>Clearpath Gazebo Simulator</description>
-  <maintainer email="fshamsfakhr@gmail.com">Luis Camero</maintainer>
-  <maintainer email="fshamsfakhr@gmail.com">Roni Kreinin</maintainer>
-  <maintainer email="fshamsfakhr@gmail.com">Tony Baltovski</maintainer>
+  <description>Scout UGV autonomous navigation simulation using Gazebo, SLAM Toolbox, and Nav2 for ROS2 Humble</description>
+  <maintainer email="fshamsfakhr@gmail.com">fshamsfakhr</maintainer>
 
   <license>BSD</license>
 
-  <author email="fshamsfakhr@gmail.com">Roni Kreinin</author>
+  <author email="luis@clearpathrobotics.com">Luis Camero</author>
+  <author email="rkreinin@clearpathrobotics.com">Roni Kreinin</author>
+  <author email="tbaltovski@clearpathrobotics.com">Tony Baltovski</author>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
+  
+  <!-- Simulation dependencies -->
   <exec_depend>ign_ros2_control</exec_depend>
   <exec_depend>ros_gz</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_image</exec_depend>
+  
+  <!-- Robot description and state -->
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  
+  <!-- ros2_control dependencies -->
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>diff_drive_controller</exec_depend>
+  <exec_depend>joint_state_broadcaster</exec_depend>
+  <exec_depend>ros2_control</exec_depend>
+  <exec_depend>ros2_controllers</exec_depend>
+  
+  <!-- TF and transforms -->
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf2_geometry_msgs</exec_depend>
+  
+  <!-- SLAM dependencies -->
+  <exec_depend>slam_toolbox</exec_depend>
+  
+  <!-- Nav2 core packages -->
+  <exec_depend>navigation2</exec_depend>
+  <exec_depend>nav2_amcl</exec_depend>
+  <exec_depend>nav2_bt_navigator</exec_depend>
+  <exec_depend>nav2_controller</exec_depend>
+  <exec_depend>nav2_costmap_2d</exec_depend>
+  <exec_depend>nav2_lifecycle_manager</exec_depend>
+  <exec_depend>nav2_map_server</exec_depend>
+  <exec_depend>nav2_planner</exec_depend>
+  <exec_depend>nav2_behaviors</exec_depend>
+  <exec_depend>nav2_waypoint_follower</exec_depend>
+  <exec_depend>nav2_smoother</exec_depend>
+  <exec_depend>nav2_velocity_smoother</exec_depend>
+  <exec_depend>nav2_msgs</exec_depend>
+  <exec_depend>nav2_common</exec_depend>
+  <exec_depend>nav2_bringup</exec_depend>
+  <!-- Visualization -->
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>rviz_common</exec_depend>
+  <exec_depend>nav2_rviz_plugins</exec_depend>
+  
+  <!-- Teleoperation -->
+  <exec_depend>teleop_twist_keyboard</exec_depend>
+  <exec_depend>teleop_twist_joy</exec_depend>
+  
+  <!-- Launch system -->
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch</exec_depend>
+  
+  <!-- Message types -->
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 
