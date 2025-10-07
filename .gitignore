@@ -1,0 +1,73 @@
+# ROS2 Build Artifacts
+build/
+install/
+log/
+
+# Colcon
+.colcon/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# RViz user configs (keep template configs)
+# Uncomment if you want to ignore all rviz configs:
+# *.rviz
+
+# TF debugging files
+*.gv
+*.pdf
+frames_*.gv
+frames_*.pdf
+
+# Temporary test scripts (if you want to keep them, remove these lines)
+# test_*.sh
+# check_*.sh
+# verify_*.sh
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ROS bag files (large binary data)
+*.bag
+*.db3
+
+# Map files generated during runtime (keep template maps)
+# *.pgm
+# *.yaml
+
+# Gazebo
+.gazebo/
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+
+# Build outputs
+*.o
+*.lo
+*.la
+*.al
+.libs
+*.so.*
+*.a
+*.pyc
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
