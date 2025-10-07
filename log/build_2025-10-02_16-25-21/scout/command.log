@@ -1,4 +1,0 @@
-Invoking command in '/home/the-kid/scout_ws/build/scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/the-kid/scout_ws/build/scout -- -j8 -l8
-Invoked command in '/home/the-kid/scout_ws/build/scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/the-kid/scout_ws/build/scout -- -j8 -l8
-Invoking command in '/home/the-kid/scout_ws/build/scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/the-kid/scout_ws/build/scout
-Invoked command in '/home/the-kid/scout_ws/build/scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/the-kid/scout_ws/build/scout

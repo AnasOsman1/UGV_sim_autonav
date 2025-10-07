@@ -1,9 +1,0 @@
-/home/the-kid/scout_ws/build/scout/CMakeFiles/uninstall.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/scout_uninstall.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/test.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/edit_cache.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/rebuild_cache.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/list_install_components.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/install.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/install/local.dir
-/home/the-kid/scout_ws/build/scout/CMakeFiles/install/strip.dir

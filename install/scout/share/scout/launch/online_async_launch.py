@@ -1,1 +1,0 @@
-/home/the-kid/scout_ws/src/scout/launch/online_async_launch.py
